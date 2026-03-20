@@ -8,8 +8,10 @@ const App = () => {
   return (
     <div>
       <FastHome></FastHome>
-      {/* <Login></Login> */}
+
+      <Login></Login>
       <SignUp></SignUp>
+
 
 
     </div>

@@ -37,7 +37,7 @@ const SignUp = () => {
                     <button className='border w-full py-2 bg-transparent backdrop-blur-3xl hover:btn btn-primary mt-6 rounded-sm text-xl'>Sign Up</button>
                 </fieldset>
                 <div className='flex items-center justify-center mt-5'>
-                    <p className='text-[13px] mr-3 text-gray-300'>Don't have an any account yet?</p>
+                    <p className='text-[13px] mr-3 text-gray-300'>If you have an any account?</p>
                     <button className=' cursor-pointer hover:text-red-600'>Log in</button>
                 </div>
             </div>

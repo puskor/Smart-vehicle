@@ -2,7 +2,8 @@
 @plugin "daisyui";
 
 
-/* :root{
-  color: black;
-  background-color: white;
-} */
+:root{
+  /* color: black;
+  background-color: white; */
+  margin: 0;
+}

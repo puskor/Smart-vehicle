@@ -1,0 +1,28 @@
+import React from 'react';
+// import bg1 from "../../assets/smart_main_bg.jpg"
+
+const CarouselSlaid = ({image}) => {
+    return (
+        <div>
+            <section className="w-full h-[400px]  flex items-center bg-cover bg-center " style={{backgroundImage:`url(${image})`}}>
+                <div className="flex flex-col md:flex-row justify-between items-center px-5 mx-auto max-w-7xl gap-8" >
+                    {/* left site */}
+                    {/* <div className="w-full md:w-1/2 text-center">
+                        <h1 className="text-2xl md:text-5xl font-bold text-gray-900">title</h1>
+                        <p className="text-red-500 py-3">subtitle</p>
+                        <button className="btn btn-secondary px-8">Click</button>
+                    </div> */}
+                    {/* rite site */}
+                    {/* <div className="w-full md:w-1/2 flex justify-center"> */}
+                    {/* <img className="w-full max-w-[350px] h-[230px] md:h-full " src="/src/assets/sky_backgraound.webp" alt="" /> */}
+                    {/* </div> */}
+                </div>
+            </section>
+
+
+        </div>
+
+    );
+};
+
+export default CarouselSlaid;
